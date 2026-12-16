@@ -1,0 +1,12 @@
+﻿{
+  "name": "same-slot-multi-batch",
+  "maxBatchSize": 3,
+  "confirmationDelaySlots": 1,
+  "submissionCosts": { "1": 5, "2": 5 },
+  "records": [
+    { "id": "A", "arrival": 1, "deadline": 2 },
+    { "id": "B", "arrival": 1, "deadline": 2 },
+    { "id": "C", "arrival": 1, "deadline": 2 },
+    { "id": "D", "arrival": 1, "deadline": 2 }
+  ]
+}
