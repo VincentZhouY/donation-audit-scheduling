@@ -1,0 +1,16 @@
+﻿{
+  "name": "fixed-period-gap",
+  "maxBatchSize": 3,
+  "confirmationDelaySlots": 1,
+  "submissionCosts": { "1": 2, "2": 8, "3": 3, "4": 7, "5": 2, "6": 9 },
+  "records": [
+    { "id": "A", "arrival": 1, "deadline": 4 },
+    { "id": "B", "arrival": 2, "deadline": 4 },
+    { "id": "C", "arrival": 2, "deadline": 5 },
+    { "id": "D", "arrival": 3, "deadline": 5 },
+    { "id": "E", "arrival": 4, "deadline": 5 },
+    { "id": "F", "arrival": 4, "deadline": 7 },
+    { "id": "G", "arrival": 5, "deadline": 7 },
+    { "id": "H", "arrival": 5, "deadline": 7 }
+  ]
+}
