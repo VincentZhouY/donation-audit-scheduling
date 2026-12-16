@@ -1,0 +1,11 @@
+﻿{
+  "name": "early-submit-gap",
+  "maxBatchSize": 3,
+  "confirmationDelaySlots": 1,
+  "submissionCosts": { "1": 3, "2": 4 },
+  "records": [
+    { "id": "A", "arrival": 1, "deadline": 3 },
+    { "id": "B", "arrival": 1, "deadline": 3 },
+    { "id": "C", "arrival": 2, "deadline": 3 }
+  ]
+}
